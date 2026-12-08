@@ -7,5 +7,8 @@ ISOT Fake News Dataset üzerinde gerçek/sahte haber sınıflandırma projesi.
 | `ISOT_Fake_News_Analysis.ipynb` | Veri analizi: veri setinin indirilmesi, keşifsel veri analizi ve kaynak/ajans ipucu taraması |
 | `ISOT_Fake_News_Full_Models.ipynb` | Kaynak temizliği, referans model denemeleri ve devir dosyalarının üretilmesi |
 | `handoff/` | Model geliştirme aşaması için devir paketi: veri hazırlama kodu ve bilinmesi gerekenler |
+| `splits/` | Eğitim, doğrulama ve test kümeleri (`train.csv`, `val.csv`, `test.csv`) |
 
 **Başlamak için:** [`handoff/README.md`](handoff/README.md) dosyasını okuyun. Veri dosyaları depoda yoktur; paylaşılan Drive klasöründen veya Kaggle'dan nasıl alınacağı orada anlatılmaktadır.
+
+Handoff dosyasındaki yönergeleri izleyerek veriyi hazırladıktan sonra veri kümesini **%70 eğitim, %15 doğrulama ve %15 test** olarak böldüm. Hazır bölmeler `splits/` klasöründedir.
